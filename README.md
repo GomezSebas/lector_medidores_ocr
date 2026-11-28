@@ -1,0 +1,1 @@
+# lector_medidores_ocr
