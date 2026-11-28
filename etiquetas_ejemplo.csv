@@ -1,0 +1,4 @@
+archivo,lectura_real,condicion
+medidor_001.jpg,01234,luz_normal
+medidor_002.jpg,05678,poca_luz
+medidor_003.jpg,00912,angulo_inclinado
