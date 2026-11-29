@@ -34,3 +34,27 @@ Código elaborado con asistencia de IA (Claude, Anthropic, 2026). Cítalo en la 
  
 ## Regla de acuerdo entre variantes (opcional)
 `--min-acuerdo N` (en `leer`) marca como REVISAR toda lectura que no coincida exactamente en al menos N variantes de preprocesamiento. Por defecto está desactivada (N=1). El comando `evaluar` compara automáticamente tres configuraciones (línea base, propuesta, propuesta con acuerdo ≥ 2) para que decidas con datos si conviene usarla.
+
+
+## Declaración de uso de inteligencia artificial
+
+El código de este repositorio (`lector_medidores.py` y `metricas.py`) fue elaborado con
+asistencia de inteligencia artificial generativa: se utilizó Claude (Claude Sonnet 5.5,
+Anthropic) en noviembre de 2026 para generar y modificar el código del prototipo.
+
+**Qué hizo la IA:** generó el código base del pipeline (preprocesamiento con OpenCV,
+lectura con EasyOCR, reglas de validación), el cálculo de las métricas ELC, ED y CER, y
+las modificaciones posteriores que pidió el grupo, como la regla de acuerdo entre variantes.
+
+**Qué hizo el grupo:** Hemos definido el tema, el problema, la eleccion de EasyOCR y el vinculo de ODS 7, los objetivos, la definicion de las 3 metricas, el diseño general del 
+prototipo, el diagrama de flujo, la planificación del proyecto, probamos fotos, ejecutamos el codigo,.
+
+**Verificación:** el código fue ejecutado y probado por el grupo con fotografías propias
+[30]. Los resultados reportados en el informe provienen de esas
+ejecuciones.
+
+El texto del informe fue redactado por los autores. Los prompts utilizados se encuentran en
+[].
+
+**Referencia (APA 7):**
+Anthropic. (2026). *Claude* (Claude Sonnet 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
