@@ -1,0 +1,31 @@
+archivo,condicion,real,pred,confianza,estado,motivo,variante,acuerdo,acierto
+00000.png,Reflejo,00000,070000,0.821,REVISAR,longitud 6 (se esperaban 5),crudo,1,0
+000001 (2).jpeg,Poca luz,000001,0000814,0.306,REVISAR,longitud 7 (se esperaban 6),crudo,1,0
+000001.jpg,Luz normal,000001,0000001,0.995,REVISAR,longitud 7 (se esperaban 6),crudo,1,0
+000002.png,Luz normal,000002,661002010000000000124,0.626,REVISAR,longitud 21 (se esperaban 6),crudo,1,0
+000003.jpeg,Luz normal,000003,0070707033333,0.331,REVISAR,longitud 13 (se esperaban 6),crudo,1,0
+0000030.png,Luz normal,0000030,0000030,0.992,OK,,crudo,1,1
+000006.png,Reflejo,000006,010030000400,0.42,REVISAR,longitud 12 (se esperaban 6),crudo,1,0
+001159.jpg,Dígito en transición,001159,0011591,0.933,REVISAR,longitud 7 (se esperaban 6),crudo,1,0
+003149.png,Luz normal,003149,0031453,0.537,REVISAR,longitud 7 (se esperaban 6),crudo,1,0
+0035001.png,Poca luz,0035001,0108083510108401,0.758,REVISAR,longitud 16 (se esperaban 7),crudo,1,0
+006736.png,Ángulo inclinado,006736,117366,0.708,OK,,crudo,1,0
+008789.png,Luz normal,008789,308789,0.492,OK,,crudo,1,0
+022078.png,Dígito en transición,022078,55022078,0.914,REVISAR,longitud 8 (se esperaban 6),crudo,1,0
+02271.jpg,Luz normal,02271,0227,0.471,REVISAR,longitud 4 (se esperaban 5),crudo,1,0
+02383.jpeg,Ángulo inclinado,02383,02383,0.982,OK,,crudo,1,1
+02854.png,Luz normal,02854,02854,0.421,OK,,crudo,1,1
+04003.png,Reflejo,04003,04003,0.981,OK,,crudo,1,1
+047943.jpg,Dígito en transición,047943,04794,0.82,REVISAR,longitud 5 (se esperaban 6),crudo,1,0
+09265.png,Poca luz,09265,09265756,0.674,REVISAR,longitud 8 (se esperaban 5),crudo,1,0
+13833.png,Dígito en transición,13833,73837,0.711,OK,,crudo,1,0
+15851.jpeg,Dígito en transición,15851,158517,0.794,REVISAR,longitud 6 (se esperaban 5),crudo,1,0
+194309.png,Luz normal,194309,494303,0.6,OK,,crudo,1,0
+207579.png,Luz normal,207579,20757961618811641824,0.239,REVISAR,longitud 20 (se esperaban 6),crudo,1,0
+2608.png,Reflejo,2608,11807688,0.757,REVISAR,longitud 8 (se esperaban 4),crudo,1,0
+32895.jpg,Luz normal,32895,328953027,0.76,REVISAR,longitud 9 (se esperaban 5),crudo,1,0
+400600.jpeg,Ángulo inclinado,400600,8,0.266,REVISAR,longitud 1 (se esperaban 6),crudo,1,0
+64521.png,Luz normal,64521,84521,0.958,OK,,crudo,1,0
+71189.png,Luz normal,71189,71189,0.924,OK,,crudo,1,1
+720328.png,Luz normal,720328,38,0.977,REVISAR,longitud 2 (se esperaban 6),crudo,1,0
+900002.jpg,Luz normal,900002,9002186,0.547,REVISAR,longitud 7 (se esperaban 6),crudo,1,0

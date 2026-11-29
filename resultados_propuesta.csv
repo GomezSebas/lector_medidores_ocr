@@ -1,0 +1,31 @@
+archivo,condicion,real,pred,confianza,estado,motivo,variante,acuerdo,acierto
+00000.png,Reflejo,00000,020000,0.949,REVISAR,longitud 6 (se esperaban 5),clahe,3,0
+000001 (2).jpeg,Poca luz,000001,0000814,0.306,REVISAR,longitud 7 (se esperaban 6),crudo,1,0
+000001.jpg,Luz normal,000001,000000,0.998,OK,,clahe,1,0
+000002.png,Luz normal,000002,661002010000000000124,0.626,REVISAR,longitud 21 (se esperaban 6),crudo,1,0
+000003.jpeg,Luz normal,000003,0070707013333,0.361,REVISAR,longitud 13 (se esperaban 6),gris,1,0
+0000030.png,Luz normal,0000030,0000030,0.992,OK,,crudo,2,1
+000006.png,Reflejo,000006,864107,0.182,REVISAR,confianza baja (0.18 < 0.4),clahe_otsu,1,0
+001159.jpg,Dígito en transición,001159,001159,0.936,OK,,clahe,1,1
+003149.png,Luz normal,003149,830,0.919,REVISAR,longitud 3 (se esperaban 6),clahe_otsu,1,0
+0035001.png,Poca luz,0035001,010131510184007,0.929,REVISAR,longitud 15 (se esperaban 7),clahe,1,0
+006736.png,Ángulo inclinado,006736,117366,0.708,OK,,crudo,1,0
+008789.png,Luz normal,008789,308789,0.518,OK,,gris,3,0
+022078.png,Dígito en transición,022078,55022078,0.991,REVISAR,longitud 8 (se esperaban 6),clahe,2,0
+02271.jpg,Luz normal,02271,0227,0.471,REVISAR,longitud 4 (se esperaban 5),crudo,3,0
+02383.jpeg,Ángulo inclinado,02383,02383,0.99,OK,,gris,3,1
+02854.png,Luz normal,02854,02854,0.655,OK,,clahe_otsu,4,1
+04003.png,Reflejo,04003,04003,1.0,OK,,clahe,3,1
+047943.jpg,Dígito en transición,047943,047947,0.698,OK,,gris,1,0
+09265.png,Poca luz,09265,09265,0.999,OK,,clahe,1,1
+13833.png,Dígito en transición,13833,73837,0.711,OK,,crudo,2,0
+15851.jpeg,Dígito en transición,15851,17585,0.462,OK,,clahe_otsu,1,0
+194309.png,Luz normal,194309,494353,0.748,OK,,gris,1,0
+207579.png,Luz normal,207579,2015796113812641824,0.253,REVISAR,longitud 19 (se esperaban 6),gris,1,0
+2608.png,Reflejo,2608,11807688,0.757,REVISAR,longitud 8 (se esperaban 4),crudo,1,0
+32895.jpg,Luz normal,32895,328953027,0.76,REVISAR,longitud 9 (se esperaban 5),crudo,1,0
+400600.jpeg,Ángulo inclinado,400600,8,0.266,REVISAR,longitud 1 (se esperaban 6),crudo,1,0
+64521.png,Luz normal,64521,64521,0.999,OK,,clahe_otsu,3,1
+71189.png,Luz normal,71189,71189,0.924,OK,,crudo,4,1
+720328.png,Luz normal,720328,38,0.996,REVISAR,longitud 2 (se esperaban 6),gris,2,0
+900002.jpg,Luz normal,900002,900218,0.624,OK,,gris,1,0
